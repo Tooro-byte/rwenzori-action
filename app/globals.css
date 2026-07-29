@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 97%;
+    --foreground: 0 0% 11%;
+    --card: 40 14% 91%;
+    --card-foreground: 0 0% 11%;
+    --popover: 40 20% 97%;
+    --popover-foreground: 0 0% 11%;
+    --primary: 160 69% 15%;
+    --primary-foreground: 40 20% 97%;
+    --secondary: 160 55% 24%;
+    --secondary-foreground: 40 20% 97%;
+    --muted: 40 14% 91%;
+    --muted-foreground: 0 0% 35%;
+    --accent: 43 68% 47%;
+    --accent-foreground: 0 0% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 14% 85%;
+    --input: 40 14% 85%;
+    --ring: 160 69% 15%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-charcoal font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Swiper custom styles */
+.swiper-pagination-bullet {
+  @apply bg-forest-deep/40 opacity-100;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-forest-deep;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  @apply text-forest-deep after:text-2xl;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-cream;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-forest-moss/30 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-forest-moss/50;
+}
